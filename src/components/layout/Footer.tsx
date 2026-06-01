@@ -8,7 +8,7 @@ export default function Footer() {
         </p>
 
         <p className="mt-2">
-          Cloud Engineer | DevOps Automation Specialist
+          DevOps/DevSecOps Engineer 
         </p>
 
         <div className="mt-4 flex justify-center gap-6">
@@ -26,7 +26,7 @@ export default function Footer() {
         <p className="mt-6 text-xs">
               Visitors: {localStorage.getItem("visits") || 1}
 
-          © {new Date().getFullYear()} amruthcloud.dev — Built with React ,Terraform  and hosted on AWS S3 with CloudFront ,kubernetes for containerization orchestration.
+          © {new Date().getFullYear()} Amruth Swamy C P .
         </p>
 
       </div>

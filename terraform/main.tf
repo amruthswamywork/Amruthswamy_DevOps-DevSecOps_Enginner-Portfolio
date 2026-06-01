@@ -1,8 +1,8 @@
 resource "aws_s3_bucket" "portfolio" {
-  bucket = "amruthcloud-dev-portfolio"
+  bucket = "Amruth-Swamy-DevOps-DevSecOps-Portfolio"
 
   tags = {
-    Name = "amruthcloud-portfolio"
+    Name = "Amruth-Swamy-DevOps-DevSecOps-Portfolio"
   }
 }
 

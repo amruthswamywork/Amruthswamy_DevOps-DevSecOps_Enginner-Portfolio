@@ -15,7 +15,7 @@ export default function Contact() {
               Let's Connect
             </h1>
             <p className="mt-4 text-gray-600 dark:text-gray-400">
-              Open to Cloud Engineering & DevOps opportunities.
+              Open to  DevOps/DevSecOps opportunities.
             </p>
           </div>
 

@@ -9,7 +9,7 @@ export default function Navbar() {
     <nav className="fixed w-full top-0 z-50 backdrop-blur-md bg-white/70 dark:bg-darkbg/70 border-b border-gray-200 dark:border-gray-800">
       <div className="max-w-7xl mx-auto px-8 py-4 flex justify-between items-center">
         <Link to="/" className="font-bold text-primary text-lg">
-          amruthcloud/DevOps.dev
+          Amruth Swamy C P-DevOps/DevSecOps Engineer
         </Link>
 
         <div className="flex items-center gap-8 text-sm">

@@ -15,7 +15,7 @@ export default function Home() {
           {/* LEFT SIDE */}
           <div>
             <p className="uppercase tracking-widest text-sm text-primary font-medium">
-              Junior
+              
             </p>
 
             <h1 className="text-6xl font-bold mt-4 leading-tight">
@@ -23,19 +23,19 @@ export default function Home() {
             </h1>
 
             <h2 className="text-2xl text-gray-600 dark:text-gray-400 mt-4">
-              Cloud | SRE | DevOps Automation Engineer
+              Junior DevOps/DevSecOps Engineer
             </h2>
 
             <p className="mt-8 text-lg text-gray-600 dark:text-gray-400 max-w-xl">
               Designing scalable AWS infrastructure and automating secure CI/CD
-              pipelines to deliver reliable cloud-native systems.
+              pipelines to deliver reliable cloud-native systems using modern DevOps practices & security best practices.
             </p>
 
             {/* Status Indicators */}
             <div className="mt-8 space-y-3">
               {[
                 "AWS Infrastructure: Operational",
-                "CI/CD Pipelines: Active",
+                "CI/CD Pipelines with Security: Active",
                 "Monitoring & Logging: Enabled",
               ].map((item, index) => (
                 <div key={index} className="flex items-center gap-3">
@@ -50,7 +50,7 @@ export default function Home() {
             {/* Buttons */}
             <div className="flex gap-6 mt-10">
               <a
-                href={`${import.meta.env.BASE_URL}Amruth_swamy_DevOps-Cloud_resume.pdf`}
+                href={`${import.meta.env.BASE_URL}Amruth_swamy -DevOps-DevSecOps_Engineer-Resume.pdf`}
                 download
                 className="px-8 py-3 bg-primary text-white rounded-xl shadow-sm hover:bg-accent transition"
               >

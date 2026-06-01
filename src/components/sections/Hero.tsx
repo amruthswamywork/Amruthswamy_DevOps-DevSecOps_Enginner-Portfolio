@@ -12,7 +12,7 @@ export default function Hero() {
           transition={{ duration: 0.6 }}
         >
           <p className="uppercase tracking-widest text-sm text-primary font-medium">
-            Cloud Engineer
+            DevOps/DevSecOps Engineer
           </p>
 
           <h1 className="text-6xl font-bold mt-4 leading-tight">
@@ -20,7 +20,7 @@ export default function Hero() {
           </h1>
 
           <h2 className="text-2xl text-gray-600 dark:text-gray-400 mt-4">
-            DevOps Automation Specialist
+            DevOps/DevSecOps Engineer | Cloud Automation Specialist
           </h2>
 
           <p className="mt-8 text-lg text-gray-600 dark:text-gray-400 max-w-xl">
@@ -47,7 +47,7 @@ export default function Hero() {
           {/* Buttons */}
           <div className="flex gap-6 mt-10">
             <a
-              href="/resume.pdf"
+              href="/Amruth_swamy -DevOps-DevSecOps_Engineer-Resume.pdf"
               download
               className="px-8 py-3 bg-primary text-white rounded-xl shadow-sm hover:bg-accent transition"
             >
@@ -72,7 +72,7 @@ export default function Hero() {
         >
           <img
             src="/profile.jpg"
-            alt="Amruth Swamy"
+            alt="Amruth Swamy C P"
             className="w-80 h-80 object-cover rounded-2xl shadow-lg"
           />
         </motion.div>

@@ -22,7 +22,7 @@ export default function Architecture() {
           </p>
 
           <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight mt-4">
-            Scalable 3-Tier Cloud Infrastructure
+            Scalable 3-Tier Cloud Infrastructure 
           </h2>
 
           <p className="mt-4 text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
