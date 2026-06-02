@@ -3,5 +3,5 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/Amruthswamy_DevOps-DevSecOps-SRE_Engineer_portfolio-/"
+  base: "/Amruthswamy_DevOps-DevSecOps_Enginner-Portfolio/",
 });
